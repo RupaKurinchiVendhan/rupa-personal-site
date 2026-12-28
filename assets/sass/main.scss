@@ -5,7 +5,7 @@
 @import 'libs/breakpoints';
 @import 'libs/html-grid';
 @import url('fontawesome-all.min.css');
-@import url("https://fonts.googleapis.com/css?family=Roboto:100,300,100italic,300italic");
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&display=swap");
 
 /*
 	Landed by HTML5 UP
@@ -152,6 +152,7 @@
 		@include vendor('transition', ('border-color #{_duration(transition)} ease-in-out', 'color #{_duration(transition)} ease-in-out'));
 		border-bottom: dotted 1px;
 		color: _palette(accent1);
+		font-weight: 350;
 		text-decoration: none;
 
 		&:hover {
@@ -162,7 +163,7 @@
 
 	strong, b {
 		color: _palette(fg-bold);
-		font-weight: _font(weight-bold);
+		font-weight: 400;
 	}
 
 	em, i {

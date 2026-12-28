@@ -9,10 +9,18 @@
 		<title>Rupa Kurinchi-Vendhan</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<script>
+			try {
+				document.documentElement.dataset.theme = localStorage.getItem('site-theme') === 'dark' ? 'dark' : 'light';
+			} catch (error) {
+				document.documentElement.dataset.theme = 'light';
+			}
+		</script>
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 	</head>
 	<body class="is-preload landing">
+		<button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><img src="images/dark.png" alt="" /></button>
 		<div id="page-wrapper">
 
 			<!-- Header -->
@@ -23,17 +31,15 @@
 							<!-- <li><a href="index.html"><b>Home</b></a></li> -->
 							<li>
 								<a href="#research">Research</a>
-								<ul>
+								<!-- <ul>
 									<li><a href="prism.html">PRISM</a></li>
 									<li><a href="benthiq.html">BenthIQ</a></li>
 									<li><a href="develop.html">D.C.'s Solar Potental</a></li>
 									<li><a href="wisosuper.html">WiSoSuper</a></li>
 									<li><a href="wirediff.html">WiREDiff</a></li>
-								</ul>
+								</ul> -->
 							</li>
-							<li><a href="#talks">Talks</a></li>
-							<li><a href="#teaching">Teaching</a></li>
-							<li><a href="#outreach">Outreach</a></li>
+							<li><a href="#teaching">Teaching & Outreach</a></li>
 							<li><a href="pdfs/cv.pdf">CV</a></li>
 						</ul>
 					</nav>
@@ -67,7 +73,7 @@
 					<div class="row">
 						<!-- First Column with Image (Centered) -->
 						<div class="col-4 col-12-medium" style="display: flex; flex-direction: column; align-items: center; justify-content: center;">
-							<img src="images/dramatic6.png" alt="About Me" style="width:100%; height: auto; border-radius: 8px; margin-bottom: 20px;">
+							<img src="images/headshot.png" alt="About Me" style="width:100%; height: auto; border-radius: 8px; margin-bottom: 20px;">
 						</div>
 						<div class="col-8 col-12-medium" style="padding-left: 3em;">
 							<header>
@@ -76,10 +82,17 @@
 
 							</header>
 							<p>
-								Hello! I am a second-year <b>Ph.D. student at MIT CSAIL,</b> advised by <a href="https://beerys.github.io">Professor Sara Beery</a> and supported by 
-								the <a href="https://www.nsfgrfp.org/">NSF Graduate Research Fellowship</a> and the MIT Tina Chan Fellowship. My research focuses on AI for
-								scientific discovery, integrating experts-in-the-loop with remote sensing images and abstract soundscapes 
-								to monitoring biodiversity at scale.
+								<b>
+									My research focuses on understanding where expert effort should be allocated in human–AI systems 
+									to enable reliable scientific inference and conservation decision-making from large-scale biodiversity data.
+								</b>
+							</p>
+							<p>
+								I am a <b>Ph.D. student at MIT CSAIL,</b> advised by <a href="https://beerys.github.io">Professor Sara Beery</a> and supported by 
+								the <a href="https://www.nsfgrfp.org/">NSF Graduate Research Fellowship</a> and the MIT Tina Chan Fellowship, with funding from the , and funding 
+								from the <a href="https://www.biodiversityai.org/">AI and Biodiversity Change Global Center</a>. 
+								Currently, I am collaborating with the <a href="https://www.earthspecies.org/">Earth Species Project</a>, developing and evaluating machine learning 
+								tools to support scientific understanding of marine mammals through passive acoustic monitoring.
 								Previously, I received my <b>B.S.c. in Computer Science at Caltech,</b> where I conducted various
 								remote sensing-based computer vision projects for land cover classification and solar and wind mapping.
 								<!-- Aside from academic research, I have completed internships with <a href="https://www.nasa.gov/langley/">NASA Langley</a>, <a href="https://www.apple.com/apple-vision-pro/">Apple</a>, and <a href="https://coralgardeners.org">Coral Gardeners</a>.  -->
@@ -91,26 +104,15 @@
 								</li>
 								<li style="display: inline-block; margin: 0 10px;">
 									<a href="https://scholar.google.com/citations?user=YY9cf7sAAAAJ&hl=en" style="font-size: 2em; color: #ffffff; display: inline-flex; align-items: center; justify-content: center;" title="Google Scholar" aria-label="Google Scholar">
-										<!-- Inline SVG mortarboard icon that inherits color via currentColor -->
-										<svg xmlns="http://www.w3.org/2000/svg" viewBox="10 0 50 50" width="1.5em" height="1em" fill="currentColor" aria-hidden="true" focusable="false">
-											<title>Google Scholar</title>
-											<!-- cap -->
-											<path d="M32 6L2 18l30 12 30-12L32 6z" />
-											<!-- top knot / tassel connector + tassel -->
-											<path d="M42 24c0 1.657-4 3-10 3s-10-1.343-10-3" fill-opacity="0.0" />
-											<!-- headband and tassel base -->
-											<path d="M20 30v8c0 6 12 10 12 10s12-4 12-10v-8l-12 4-12-4z" />
-											<!-- tassel -->
-											<path d="M40 40c0 3-4 6-8 6s-8-3-8-6" />
-										</svg>
+										<img class="scholar-icon" src="images/google-scholar-icon.png" alt="" />
 									</a>
 								</li>
 								<li style="display: inline-block; margin: 0 10px;">
 									<a href="https://www.linkedin.com/in/rupakurinchi-vendhan/" class="icon brands fa-linkedin" style="font-size: 2em; color: #ffffff;" title="LinkedIn"></a>
 								</li>
-								<li style="display: inline-block; margin: 0 10px;">
+								<!-- <li style="display: inline-block; margin: 0 10px;">
 									<a href="https://github.com/RupaKurinchiVendhan" class="icon brands fa-github" style="font-size: 2em; color: #ffffff;" title="GitHub"></a>
-								</li>
+								</li> -->
 								<li style="display: inline-block; margin: 0 10px;">
 									<a href="https://x.com/RupaKVendhan" class="icon brands fa-twitter" style="font-size: 2em; color: #ffffff;" title="X (Twitter)"></a>
 								</li>
@@ -194,27 +196,101 @@
 						</ul>
 					</div>
 				</section> -->
-			<!-- News Section -->
-			<!-- <section id="news" class="wrapper style1">
-				<div class="container">
-					<h3>News</h3>
-					<ul style="list-style: none; padding: 0;">
-						<li style="margin-bottom: 1.5em;">
-							<b>April 2026:</b> PRISM paper accepted to ICLR 2026! Excited to present our work on controllable and compositional image restoration for scientific imagery.
-						</li>
-						<li style="margin-bottom: 1.5em;">
-							<b>April 2026:</b> Gave a talk at Google on <a href="https://arxiv.org/abs/2511.15656">INQUIRE-Search</a>, a framework for effciently extracting ecological insights from large image repositories.
-						</li>
-						<li style="margin-bottom: 1.5em;">
-							<b>September 2025:</b> Gave a talk on benthic classification for reef restoration at the Break Through Tech AI program at MIT.
-						</li>
-					</ul>
-				</div>
-			</section> -->
 				<section id="research" class="wrapper style1">
 					<div class="container">
-						<h3>Selected Research</h3>
-						
+						<section id="research-interests">
+							<h3>Research Interests</h3>
+							<p>Questions I'm currently thinking about:</p>
+							<ul>
+								<li><b>Conservation decision-making:</b> What scientific information actually matters for conservation decisions, and how reliable and precise does it need to be?</li>
+								<li><b>Expert effort allocation:</b> Given a specific scientific question or conservation objective, where in the pipeline should limited expert effort be allocated to maximize its impact?</li>
+								<li><b>Data collection:</b> How do we determine what data should be collected in the first place, at what granularity, and through which modalities, to support downstream scientific understanding and decision-making?</li>
+							</ul>
+						</section>
+
+						<section id="news">
+							<h3>Recent News</h3>
+							<div class="news-scroll" tabindex="0" role="region" aria-label="Recent news; scroll for more">
+								<ul>
+									<li><b>December 2026:</b> Our paper, “Stop Optimizing for the Middleman: Re-allocating Expert Time to Directly Improve Scientific Inference,” will appear at ICLR 2027.</li>
+									<li><b>December 2026:</b> Released a <a href="https://ecoevorxiv.org/repository/view/16527/">preprint</a> on machine learning and eDNA.</li>
+									<li><b>October 2026:</b> Received an Honorable Mention for INQUIRE-Search in the <a href="https://libraries.mit.edu/opendata/open-data-mit-home/mit-prize/">MIT Open Data Prize</a> with Julia Chae.</li>
+									<li><b>September 2026:</b> Co-led the organization of the third <a href="https://cv4e-workshop.github.io/">CV4E Workshop</a> and second <a href="https://vap.aau.dk/marinevision/">Workshop on Marine Vision</a> at ECCV in Malmö.</li>
+									<li><b>September 2026:</b> Started an internship with the <a href="https://www.earthspecies.org/">Earth Species Project</a>, working on sound event detection for marine mammals.</li>
+									<li><b>September 2026:</b> Presented a poster on “Finding Needles in the Haystack: Transductive Active Labeling for Bioacoustics” at the ECCV Computer Vision for Ecology workshop.</li>
+									<li><b>May 2026:</b> Received my master’s degree in Electrical Engineering and Computer Science from MIT.</li>
+									<li><b>April 2026:</b> Presented <a href="https://arxiv.org/abs/2603.14151">PRISM</a> at ICLR 2026!</li>
+									<li><b>April 2026:</b> Gave a talk at Google on <a href="https://arxiv.org/abs/2511.15656">INQUIRE-Search</a>, a framework for efficiently extracting ecological insights from large image repositories.</li>
+									<li><b>April 2026:</b> Co-organized the BioDCASE <a href="https://biodcase.github.io/challenge2026/task4">Active Learning for Bioacoustics Challenge</a>.</li>
+									<li><b>January 2026:</b> Co-led reef mapping fieldwork and taught computer vision and machine learning for MIT’s Traveling Research Environmental Experiences course.</li>
+									<li><b>2026:</b> Co-authored <a href="https://www.sciencedirect.com/science/article/pii/S3117347026000179">“Accelerating deep-sea research through accessible technologies”</a> and <a href="https://arxiv.org/abs/2511.15656">INQUIRE-Search</a>, published in <i>Trends Open</i> and <i>Ecological Informatics</i>, respectively.</li>
+									<li><b>November 2025:</b> Presented a <a href="prism.html">PRISM</a> poster at the <a href="https://necv2025.github.io/">New England Computer Vision workshop</a>.</li>
+									<li><b>October 2025:</b> Co-organized the <a href="https://cv4e-workshop.github.io/">Computer Vision for Ecology</a> and <a href="https://vap.aau.dk/marinevision/">Joint Workshop on Marine Vision</a> workshops at ICCV.</li>
+									<li><b>September 2025:</b> Presented PRISM at the <a href="https://www.noaa.gov/events/7th-noaa-ai-workshop-2025">7th NOAA AI Workshop</a>.</li>
+									<li><b>July 2025:</b> Gave a talk on mapping corals with aerial drones for Break Through Tech AI at MIT.</li>
+									<li><b>April 2025:</b> Received the <a href="https://www.nsfgrfp.org/">NSF Graduate Research Fellowship</a> and presented coral mapping research at the MIT Ocean Engineering Seminar.</li>
+									<li><b>2025:</b> Served as president of Graduate Women in Course 6 at MIT.</li>
+									<li><b>December 2024:</b> Served as a visiting lecturer for <a href="https://sites.google.com/aims.ac.za/dl4ecology-course">Deep Learning for Ecology</a> at the African Institute of Mathematical Sciences in Cape Town.</li>
+									<li><b>September 2024:</b> Began my Ph.D. in Electrical Engineering and Computer Science at MIT, advised by Sara Beery.</li>
+									<li><b>June 2024:</b> Graduated from Caltech with a B.S. in Computer Science and received the <a href="https://tadeans.caltech.edu/prizes.html">Mabel Beckman leadership award</a>.</li>
+									<li><b>2024:</b> Released <a href="benthiq.html">BenthIQ</a>, a transformer-based benthic classification model for coral restoration.</li>
+									<li><b>February 2024:</b> Placed third in the Doris S. Perpall Speaking Competition.</li>
+									<li><b>November 2023:</b> Presented benthic classification research at the Berkeley AI Research Climate Initiative and Caltech International Education Week.</li>
+									<li><b>October 2023:</b> Presented BenthIQ at Caltech’s Doris S. Perpall Speaking Competition.</li>
+									<li><b>September 2023 – March 2024:</b> Served as a teaching assistant for Data, Algorithms, and Society at Caltech.</li>
+									<li><b>July 2023:</b> Presented <a href="wirediff.html">WiREDiff</a> at the Caltech Machine Learning Showcase.</li>
+									<li><b>June 2023:</b> Received the Samuel P. and Frances Krown Fellowship.</li>
+									<li><b>May 2023:</b> Received the Advocating Change Together (ACT) Award and Rise Teaching Award; began serving on the Caltech Y board, including as president through June 2024.</li>
+									<li><b>April 2023:</b> Named a semifinalist for the Mari Peterson Ligocki Memorial Award for Community Service and the Jack E. Froehlich Memorial Award for Academic Excellence.</li>
+									<li><b>March 2023 – June 2024:</b> Served as a teaching assistant and head teaching assistant for Learning Systems I &amp; II at Caltech.</li>
+									<li><b>March 2023:</b> Began working with Coral Gardeners on <a href="benthiq.html">benthic classification for coral restoration</a>.</li>
+									<li><b>Fall 2022:</b> Studied abroad at St. Catharine’s College, University of Cambridge.</li>
+									<li><b>September 2022:</b> Presented work on atlas packing for volumetric rendering to Apple’s Board of Technology Directors after a summer internship.</li>
+									<li><b>December 2021:</b> Presented <a href="wisosuper.html">WiSoSuper</a> at the NeurIPS Climate Change AI workshop and began research on species distribution modeling at Caltech.</li>
+									<li><b>November 2021:</b> Presented <a href="develop.html">solar potential research for Washington, D.C.</a> at the NASA Earth Science DEVELOP National Symposium.</li>
+									<li><b>September 2021:</b> Joined NASA DEVELOP to work on solar potential mapping for Washington, D.C.</li>
+									<li><b>June 2021:</b> Began research on <a href="wisosuper.html">WiSoSuper</a>, benchmarking super-resolution methods for wind and solar data.</li>
+								</ul>
+							</div>
+							<p class="news-scroll-hint">Scroll to see more news.</p>
+						</section>
+
+						<h3>Selected Publications</h3>
+						See my <a href="https://scholar.google.com/citations?user=YY9cf7sAAAAJ&hl=en&oi=ao">Google Scholar</a> page for the full list.
+						<br><br>
+						<!-- Finding Needles in the Haystack -->
+						<div class="row" style="margin-bottom: 2em; align-items: center;">
+							<div class="col-2 col-12-medium" style="text-align: center;">
+								<img src="images/trans.png" alt="Illustration of transductive active labeling" style="width: 200px; height: 200px; border-radius: 50%; object-fit: cover;">
+							</div>
+							<div class="col-10 col-12-medium" style="padding-left: 5em;">
+								<h4><a href="https://arxiv.org/abs/2606.03821">Finding Needles in the Haystack: Transductive Active Labeling in Ecology</a></h4>
+								<p><b>Rupa Kurinchi-Vendhan,</b> Sara Beery<br>
+								<i>arXiv preprint</i> | 2026</p>
+								<p>This work studies how active labeling can efficiently annotate ecological datasets while accounting for expert-provided labels and the discovery of rare examples. It proposes a stopping criterion that combines predictive performance with discovery to reduce premature stopping.</p>
+								<ul class="actions">
+									<li><a href="https://arxiv.org/abs/2606.03821" class="button">Paper</a></li>
+									<li><a href="https://github.com/RupaKurinchiVendhan/Transductive-AL-for-Ecology" class="button">Code</a></li>
+								</ul>
+							</div>
+						</div>
+
+						<!-- Machine Learning for eDNA Metabarcoding -->
+						<div class="row" style="margin-bottom: 2em; align-items: center;">
+							<div class="col-2 col-12-medium" style="text-align: center;">
+								<img src="images/eDNA.png" alt="Environmental DNA research" style="width: 200px; height: 200px; border-radius: 50%; object-fit: cover;">
+							</div>
+							<div class="col-10 col-12-medium" style="padding-left: 5em;">
+								<h4><a href="https://ecoevorxiv.org/repository/view/16527/">Machine Learning for eDNA Metabarcoding: Opportunities and Challenges</a></h4>
+								<p><b>Rupa Kurinchi-Vendhan*,</b> Jonathan Sauder*, Camille Albouy, Loïc Pellissier, Sara Beery<br>
+								<i>EcoEvoRxiv preprint</i> | 2026 &nbsp; (* equal contribution)</p>
+								<p>This perspective introduces environmental DNA metabarcoding as a source of biodiversity data for machine learning researchers and highlights opportunities to improve analytical workflows and support ecological discovery.</p>
+								<ul class="actions">
+									<li><a href="https://ecoevorxiv.org/repository/view/16527/" class="button">Paper</a></li>
+								</ul>
+							</div>
+						</div>
+
 						<!-- PRISM Research Project -->
 						<div class="row" style="margin-bottom: 2em; align-items: center;">
 							<div class="col-2 col-12-medium" style="text-align: center;">
@@ -300,11 +376,11 @@
 								</ul>
 							</div>
 						</div>
-						<section id="talks" class="wrapper style3 special fade">
+						<!-- <section id="talks" class="wrapper style3 special fade">
 							<div class="container">
 							</div>
-						</section>
-						<section id="talks">
+						</section> -->
+						<!-- <section id="talks">
 							<h3>Talks</h3>
 							<h4>Benthic Classification for Reef Restoration</h4>
 							<ul>
@@ -327,12 +403,14 @@
 							<ul>
 								<li><b>September 2022:</b> <i>Atlas Packing for Volumetric Rendering</i> — Apple Board of Technology Directors</li>
 							</ul>
-						</section>
+						</section> -->
 						
 						
 						
 						<section id="teaching">
-							<h3>Teaching</h3>
+							<h3>Teaching & Outreach</h3>
+							<p>I co-organized the <a href="https://cv4e-workshop.github.io/">Computer Vision for Ecology (CV4E) Workshop</a> and the <a href="https://vap.aau.dk/marinevision/">Joint Workshop on Marine Vision</a> at both ICCV 2025 and ECCV 2026. 
+							   I also co-organized the 2026 BioDCASE <a href="https://biodcase.github.io/challenge2026/task4">Active Learning for Bioacoustics</a> Challenge.</p>
 							
                             <div style="display: flex; gap: 2em; margin-bottom: 2em; align-items: center;">
                                 <div style="flex: 1;">
@@ -363,8 +441,8 @@
                                         <br>	
                                         Organized week-long lectures and coding sessions for 10 students on fundamentals of computer vision 
                                         and its applications in ecology. Assisted students on an object detection-based African Penguin 
-                                        activity heat-mapping pipeline in collaboration with the Two Oceans Aquarium in Cape Town. 
-                                        Course Webpage: https://sites.google.com/aims.ac.za/dl4ecology-course.
+                                        activity heat-mapping pipeline in collaboration with the Two Oceans Aquarium in Cape Town. Visit the 
+                                        course website <a href="https://sites.google.com/aims.ac.za/dl4ecology-course">here</a>.
                                     </p>
                                 </div>
                                 <div style="flex-shrink: 0;">
@@ -399,22 +477,18 @@
 							<div class="container">
 							</div>
 						</section>
-						<section id="outreach">
+						<!-- <section id="outreach">
 							<h3>Outreach</h3>
-							<ul>
-								<li><b>October 2025:</b> Co-organized the Computer Vision for Ecology (CV4E) Workshop at ICCV 2025.</li>
-								<li><b>October 2025:</b> Co-organized the Joint Workshop on Marine Vision at ICCV 2025.</li>
-								<li><b>May 2026:</b> Co-organizing the BioDCASE Active Learning Challenge.</li>
-							</ul>
-						</section>
+							
+						</section> -->
 					</div>
 				</section>	
 
 
 			<!-- Footer -->
-			<section id="five" class="wrapper style2 special fade">
+			<section id="five" class="wrapper style2 special fade site-footer">
 				<ul class="copyright">
-					&copy; Rupa Kurinchi-Vendhan. All rights reserved. Design: HTML5 UP
+					&copy; Rupa Kurinchi-Vendhan. All rights reserved. Last updated: December 2026.
 				</ul>
 			</section>
 
@@ -429,6 +503,45 @@
 			<script src="assets/js/breakpoints.min.js"></script>
 			<script src="assets/js/util.js"></script>
 			<script src="assets/js/main.js"></script>
+
+			<script>
+				(function () {
+					var toggle = document.getElementById('theme-toggle');
+					function updateToggle() {
+						var dark = document.documentElement.dataset.theme === 'dark';
+						var label = dark ? 'Switch to light mode' : 'Switch to dark mode';
+						toggle.querySelector('img').src = dark ? 'images/light.svg' : 'images/dark.png';
+						toggle.setAttribute('aria-label', label);
+						toggle.setAttribute('title', label);
+					}
+					toggle.addEventListener('click', function () {
+						var theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+						document.documentElement.dataset.theme = theme;
+						try { localStorage.setItem('site-theme', theme); } catch (error) { /* Keep the choice for this page view. */ }
+						updateToggle();
+					});
+					updateToggle();
+				}());
+			</script>
+
+			<script>
+				(function () {
+					var box = document.querySelector('.news-scroll');
+					if (!box) return;
+					var list = box.querySelector('ul');
+					function sizeNews() {
+						var items = list.querySelectorAll('li');
+						if (items.length < 6) return;
+						var height = Math.ceil(items[4].getBoundingClientRect().bottom - box.getBoundingClientRect().top + box.scrollTop);
+						box.style.maxHeight = height + 'px';
+					}
+					window.addEventListener('resize', sizeNews);
+					window.addEventListener('load', sizeNews);
+					if (document.fonts && document.fonts.ready) document.fonts.ready.then(sizeNews);
+					if (window.ResizeObserver) new ResizeObserver(sizeNews).observe(list);
+					sizeNews();
+				}());
+			</script>
 
 			<!-- Slideshow JavaScript -->
 			<script>
